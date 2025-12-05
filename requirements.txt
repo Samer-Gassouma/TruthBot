@@ -1,0 +1,29 @@
+# Web Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# AI/ML Libraries
+torch>=2.5.0
+transformers>=4.35.0
+sentence-transformers>=2.2.2
+pillow>=10.1.0
+opencv-python>=4.8.1.78
+
+# Image Processing
+# Note: tesseract-ocr must be installed system-wide (apt install tesseract-ocr)
+pytesseract>=0.3.10
+
+# HTTP Requests
+httpx>=0.25.1
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.3
+aiofiles>=23.2.1
+
+# CORS is built into FastAPI, no separate package needed
+
